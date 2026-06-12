@@ -43,24 +43,6 @@ Technologies Used
 - SQLite
 - Tkinter
 
-Installation
-
-1. Clone the repository:
-
-git clone https://github.com/Umasrivarma/multi-fusion-Autism-detection.git
-
-2. Move to the project directory:
-
-cd multi-fusion-Autism-detection
-
-3. Install dependencies:
-
-pip install -r requirements.txt
-
-Running the Project
-
-python app.py
-
 Dataset
 
 The datasets used for training are not included in this repository due to size limitations. Users may use publicly available autism screening, facial image, and activity recognition datasets.
